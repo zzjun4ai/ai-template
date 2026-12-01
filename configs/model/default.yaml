@@ -1,9 +1,0 @@
-# @package model
-
-_target_: models.model.BaseModule
-lr: ${train.optimizer.lr}
-weight_decay: ${train.optimizer.weight_decay}
-scheduler_factor: ${train.scheduler.factor}
-scheduler_patience: ${train.scheduler.patience}
-scheduler_min_lr: ${train.scheduler.min_lr}
-scheduler_monitor: ${train.scheduler.monitor}

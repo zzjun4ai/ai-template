@@ -141,6 +141,7 @@ wandb/
 .wandb/
 mlruns/
 profiling/
+tools/
 
 # Hydra
 .hydra/
